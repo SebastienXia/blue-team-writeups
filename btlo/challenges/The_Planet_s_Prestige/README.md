@@ -41,13 +41,13 @@ Inspecting the raw `.eml` file headers (`From`, `Received`, `To`, and `Reply-To`
 
 > **Finding:** The message was spoofed using an external anonymity/spoofing service (`emkei[.]cz`) to bypass basic visual checks by the recipient, while routing all replies to an attacker-controlled disposable domain (`pashter[.]com`).
 
-<img src="#" alt="Header information in VS Code">
+<img src="assets/header.png" alt="Header information in VS Code">
 
 ### 3.2 Email Body Decoding
 
 Opening the `.eml` body shows that the text content is encoded in **Base64**. Using **CyberChef** (`From Base64` recipe), we decode the payload to read the plaintext message from the attacker.
 
-<img src="#" alt="Decoded email body on CyberChef">
+<img src="assets/cyberchef.png" alt="Decoded email body on CyberChef">
 
 ### 3.3 Attachment Inspection (Magic Bytes)
 
@@ -61,7 +61,7 @@ file name_file.pdf
 & "C:\Program Files\Git\usr\bin\file.exe" name_file.pdf
 ```
 
-<img src="#" alt="File command output showing Zip archive">
+<img src="assets/filecommand.png" alt="File command output showing Zip archive">
 
 > **Finding:** Despite the `.pdf` extension, the `file` command reveals that it is actually a **ZIP archive**. This is a classic extension-spoofing/masquerading technique.
 
@@ -73,11 +73,11 @@ Rename the file extension from `.pdf` to `.zip` and extract its contents safely.
 exiftool extracted_file
 ```
 
-<img src="#" alt="Exiftool metadata output">
+<img src="assets/exiftool.png" alt="Exiftool metadata output">
 
 Inspecting the extracted Excel workbook (`.xlsx`), we navigate to **`Sheet3`, cell `C4`**, which contains a **Base64-encoded string**. Decoding this value in **CyberChef** reveals a clue pointing to the target location.
 
-<img src="#" alt="C4 cell decoded on CyberChef">
+<img src="assets/location_xlsx.png" alt="C4 cell decoded on CyberChef">
 
 ---
 
