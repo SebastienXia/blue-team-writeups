@@ -1,3 +1,5 @@
+<img src="default.jpg" alt="banner-btlo-challenges">
+
 # BTLO's Challenges WriteUps
 
 | Date | Name |
