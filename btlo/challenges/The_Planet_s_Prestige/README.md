@@ -1,4 +1,4 @@
-# [Write-up] The Planet's Prestige
+# [Write-up] <a href="https://blueteamlabs.online/home/challenge/the-planets-prestige-e5beb8e545">The Planet's Prestige</a>
 
 > **Scenario:** CoCanDa, a planet known as *'The Heaven of the Universe'*, has been having a bad year. A series of riots have taken place across the planet due to the frequent abduction of citizens, known as CoCanDians, by a mysterious force. CoCanDa’s Planetary President arranged a war-room with the best brains and military leaders to work on a solution. After the meeting concluded, the President was informed his daughter had disappeared. CoCanDa agents spread across multiple planets were working day and night to locate her. Two days later there was no update, no demand for ransom, and no clue regarding the whereabouts of the missing people. On the third day, a CoCanDa representative—an Army Major on Earth—received a suspicious email.
 
