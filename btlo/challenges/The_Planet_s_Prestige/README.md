@@ -32,6 +32,11 @@ This investigation was triggered when a CoCanDa representative (an Army Major st
 
 ### 3.1 Initial Triage (Header Analysis)
 
+Put the .eml in the visual .eml reader (emlreader site) :
+
+<img src="assets/emlreader.png" alt="emlreader visual">
+
+
 Inspecting the raw `.eml` file headers (`From`, `Received`, `To`, and `Reply-To`) inside Visual Studio Code (using `CTRL+F` for quick string matching) reveals clear indicators of email spoofing:
 
 - **To Header:** `billjobs@microapple.com` (destination address).
