@@ -4,7 +4,7 @@
 | :--- | :--- |
 | **Platform** | Blue Team Labs Online (BTLO) |
 | **Type** | Challenge *(Retired)* |
-| **Category** | DFIR / File Carving / CTF-like |
+| **Category** | DFIR / File Carving / CTF-Like |
 | **Difficulty** | Easy |
 | **Date** | 2026-12-30 |
 | **Verdict** | Benign (Training / CTF Exercise) |
