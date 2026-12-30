@@ -22,7 +22,7 @@ This investigation was triggered when a CoCanDa representative (an Army Major st
 
 ## 2. Scenario & Scope
 
-- **Objective:** Analyze the raw email `A Hope to CoCanDa.eml` (download [here](#)) to inspect its headers, body, and attachments, identify spoofing/C&C indicators, and extract hidden clues.
+- **Objective:** Analyze the raw email `A Hope to CoCanDa.eml` (download <a href="assets/A Hope to CoCanDa.eml">here</a>) to inspect its headers, body, and attachments, identify spoofing/C&C indicators, and extract hidden clues.
 - **Provided Artifacts:** `A Hope to CoCanDa.eml`
 - **Affected Assets:** CoCanDa representative's mailbox (Army Major on Earth)
 
