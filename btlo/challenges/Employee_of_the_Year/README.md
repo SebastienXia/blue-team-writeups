@@ -48,12 +48,12 @@ Then in the terminal the photorec interface will appear, go on Process > Your Pa
 
 Let's look at the `.gif` file, not really interesting but that will respond the question 1.
 
-<img src="assets/gif_file_screenshot" alt="gif file content">
+<img src="assets/gif_file_screenshot.png" alt="gif file content">
 
 Lets do this with all the files on the directory :
 
-<img src="assets/flag1_screenshot" alt="flag1 content">
-<img src="assets/flag2_base64_screenshot" alt="flag2 content">
+<img src="assets/flag1_screenshot.png" alt="flag1 content">
+<img src="assets/flag2_base64_screenshot.png" alt="flag2 content">
 
 ```
 (convert to from base64 with CyberChef tool)
@@ -74,7 +74,7 @@ exiftool name.extension
 
 We need to know the file system to do that we have the command line `fsstat` [here](https://manpages.ubuntu.com/manpages/focal/man1/fsstat.1.html), with the option `-o 2048` so that the command start to do his thing at sectors 2048.
 
-<img src="assets/file_system" alt="the file system of the .dd">
+<img src="assets/file_system.png" alt="the file system of the .dd">
 
 ## 4. Timeline of Events
 
