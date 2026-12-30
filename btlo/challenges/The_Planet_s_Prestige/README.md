@@ -6,7 +6,7 @@
 | :--- | :--- |
 | **Platform** | Blue Team Labs Online (BTLO) |
 | **Type** | Challenge *(Retired)* |
-| **Category** | Email Forensics / CTF-like |
+| **Category** | Email Forensics / CTF-Like |
 | **Difficulty** | Easy |
 | **Date** | 2026-12-29 |
 | **Verdict** | **True Positive** (Spoofed / Suspicious Email) |
